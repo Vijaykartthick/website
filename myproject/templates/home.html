@@ -1,0 +1,50 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/home.css'  %}">
+</head>
+<body>
+    
+    <div class="fnp">
+        <nav>
+        <h1 class="logo">ECOM</h1>
+            <a href="{% url 'electric'  %}">electric</a>
+            <a href="{% url 'fashion'  %}">fashion</a>
+            <a href="{% url 'geocery'  %}">geocery</a>
+            <a href="{% url 'healthcare'  %}">healthcare</a>
+            <a href="{% url 'about'  %}">about</a>
+    </nav>
+
+    <h1>this is home pages</h1>
+    <div class="pic">
+    <img src="{% static 'images/ballpic.jpg'  %}" alt="">
+    <img src="{% static 'images/kawasaki.jpg'  %}" alt="">
+    <img src="{% static 'images/bus.jpg'  %}" alt="">
+    <img src="{% static 'images/i[hone.jpg'  %}" alt="">
+    </div>
+    <div class="pic">
+    
+    <img src="{% static 'images/car.jpg'  %}" alt="">
+    <img src="{% static 'images/lap.jpg'  %}" alt="">
+    <img src="{% static 'images/cartoon.jpg'  %}" alt="">
+    <img src="{% static 'images/victory.jpg'  %}" alt="">
+    </div>
+
+    <div class="pic">
+    
+    <img src="{% static 'images/luxerous.jpg'  %}" alt="">
+    <img src="{% static 'images/hyy.jpg'  %}" alt="">
+    <img src="{% static 'images/cat.jpg'  %}" alt="">
+    <img src="{% static 'images/war.jpg'  %}" alt="">
+    </div>
+
+
+    </div>
+
+</body>
+</html>

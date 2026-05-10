@@ -1,0 +1,23 @@
+
+nav{
+    background-color: rgb(255, 145, 0);
+    display: flex;
+    justify-content: space-evenly;
+    height: 10vh;
+    align-items:center;
+    a{
+        text-decoration: none;
+        color: white;
+        font-size: large;
+        font-style: italic;
+    }
+
+    .logo{
+        font-style: italic;
+        font-size:10ch;
+    }
+}
+
+h1{
+    text-align: center;
+}

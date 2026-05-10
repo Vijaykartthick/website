@@ -1,0 +1,22 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{%  static 'css/fashion.css' %}">
+</head>
+<body>
+    <nav>
+        <h1 class="logo">ECOM</h1>
+         <a href="{% url 'home'  %}">home</a>
+         <a href="{% url 'electric'  %}">electric</a>
+         <a href="{% url 'geocery'  %}">geocery</a>
+         <a href="{% url 'healthcare'  %}">healthcare</a>
+         <a href="{% url 'about'  %}">about</a>
+    </nav>
+    <h1>fashion</h1>
+</body>
+</html>
